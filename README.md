@@ -300,7 +300,6 @@ BatteryHub.exe --list     # print every device and its battery level, then exit
 BatteryHub.exe --json     # print a JSON array of devices and battery levels, then exit
 BatteryHub.exe --dump     # every HID collection, HID devices that could not be opened, all USB devices (also ones
                                # without a HID interface) and Bluetooth devices; also saved to %TEMP%\BatteryHub-dump.txt
-BatteryHub.exe --report   # open the "Request support for a device" window
 BatteryHub.exe --demo     # sample devices of every brand instead of real ones (screenshots, checking colors)
 BatteryHub.exe --quit     # close the running instance
 ```
@@ -317,11 +316,9 @@ also accepts `--help`. `--json` prints a stable array that scripts and bar widge
 `graceSec` is how long the app keeps showing the last known level while the device is asleep.
 Adding new fields is backwards compatible.
 
-**Device not shown?** Right-click the widget or tray icon and choose **Request support for a device...**. Pick the device, check
-what will be sent (it is shown word for word: the device name, its type, its USB/HID ids and interface layout, and your optional
-name and notes) and click **Send**. It goes on the public list at [krisgfx.com/tools](https://krisgfx.com/tools/#requested) and
-opens or updates a GitHub issue. **Copy full report** puts the complete `--dump` on the clipboard for the issue.
-Report data is sent only when you click Send. Official Windows builds can also contact GitHub
+**Device not shown?** [Open an issue](https://github.com/umuterdev/BatteryHub/issues) with the output of `BatteryHub.exe --dump`.
+The original app's "Request support for a device" window sent requests to the original author's site; this fork turns it off
+(`kDeviceRequestForm` in `src/main.cpp`), so the app sends no device data anywhere. Windows builds can contact GitHub
 to check for updates, as described in [Updates on Windows](#updates-on-windows); update checks
 do not send device or battery information.
 
