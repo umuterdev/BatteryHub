@@ -1,12 +1,47 @@
 # BatteryHub
 
-*Formerly **Wireless Battery**. Version 1.1.0 renamed the app; an update keeps your settings, startup choice and battery history.*
-
-> **About this fork:** BatteryHub was created by [krisgfx9](https://github.com/krisgfx9). The original repository (`krisgfx9/Wireless-Device-Battery-Monitor`) is no longer available on GitHub, so this repository continues from its last public state (upstream commit `fd2267d`, 2026-11-20) under the same GPL-3.0 license. Releases here are built by this repository's GitHub Actions and are not signed by the original author.
-
 Battery levels of your wireless mouse, headset, keyboard and controller, right on the Windows taskbar.
 
 ![BatteryHub on the taskbar](docs/screenshot.png)
+
+**[⬇ Download the latest release](https://github.com/umuterdev/BatteryHub/releases/latest)** · [What's in this fork](#about-this-fork) · [Supported devices](#supported-devices)
+
+## About this fork
+
+BatteryHub was created by [krisgfx9](https://github.com/krisgfx9). The original repository
+(`krisgfx9/Wireless-Device-Battery-Monitor`) is no longer available on GitHub. This repository continues from its
+last public state (upstream commit `fd2267d`, 2026-11-20) under the same GPL-3.0 license. All device support and
+the core app are the original author's work.
+
+### Changes in the releases
+
+| Version | Changes |
+|---|---|
+| **1.2.1** | The "Request support for a device" window is turned off. It sent requests to the original author's site, which this fork does not run. The app no longer sends device data anywhere. To ask for a device, [open an issue](https://github.com/umuterdev/BatteryHub/issues) with the output of `BatteryHub.exe --dump`. |
+| **1.2.0** | First release of the fork. The upstream code as of 2026-11-20, which is newer than the last upstream release (1.1.0). Update checks, the "Support the project" menu item and the download links now point to this repository. The upstream donation links are removed. |
+
+### In development
+
+These features are being built on separate branches. They are **not in a release yet**.
+
+- **Now playing:** shows the current song (album art, title, artist) next to the battery levels. It reads Windows'
+  own media controls, so it works with Spotify, browsers and any other player, with no account or API key. You can
+  play/pause and skip tracks from the taskbar.
+- **Widget styles:** *classic*, *cards* (each device on its own rounded card), *rings* (the level as a ring
+  around the icon) and *minimal* (a slim level bar). Bars and rings turn green, amber or red with the level.
+- **Song looks:** album cover, a turning record player, a cassette, an equalizer, or an album-colour glow with a
+  progress line.
+
+### Good to know
+
+- Releases are built by this repository's [GitHub Actions](https://github.com/umuterdev/BatteryHub/actions) and
+  are **not code-signed**. Windows SmartScreen may say "Windows protected your PC" on first run: choose
+  **More info → Run anyway**.
+- The app can tell you that a new release is out, but it cannot install updates by itself. Automatic installs need
+  the original author's signing key, which this fork does not have. Download new versions from the
+  [releases page](https://github.com/umuterdev/BatteryHub/releases).
+- Settings are stored in the same place as the original app, so installing over the original BatteryHub keeps your
+  devices, names and history.
 
 > **Just want it working?** Download **[BatteryHub-Setup](https://github.com/umuterdev/BatteryHub/releases/latest)** from the latest release. Use the per-user installation for setup without administrator rights; see the [installation notes](#install) for unsigned-app warnings and the all-users option.
 >
