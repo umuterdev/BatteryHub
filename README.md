@@ -2,7 +2,9 @@
 
 Battery levels of your wireless mouse, headset, keyboard and controller, right on the Windows taskbar.
 
-![BatteryHub on the taskbar](docs/screenshot.png)
+![BatteryHub on the taskbar with the playing song](docs/fork/style-cards.png)
+
+<sub>Cards style with the now-playing song: features of this fork that are [in development](#in-development).</sub>
 
 **[⬇ Download the latest release](https://github.com/umuterdev/BatteryHub/releases/latest)** · [What's in this fork](#about-this-fork) · [Supported devices](#supported-devices)
 
@@ -31,6 +33,15 @@ These features are being built on separate branches. They are **not in a release
   around the icon) and *minimal* (a slim level bar). Bars and rings turn green, amber or red with the level.
 - **Song looks:** album cover, a turning record player, a cassette, an equalizer, or an album-colour glow with a
   progress line.
+
+| Widget style | | Song look | |
+|---|---|---|---|
+| Classic | ![Classic style](docs/fork/style-classic.png) | Record player | ![Record player look](docs/fork/look-vinyl.png) |
+| Cards | ![Cards style](docs/fork/style-cards.png) | Cassette | ![Cassette look](docs/fork/look-cassette.png) |
+| Rings | ![Rings style](docs/fork/style-rings.png) | Equalizer | ![Equalizer look](docs/fork/look-equalizer.png) |
+| Minimal | ![Minimal style](docs/fork/style-minimal.png) | Album glow | ![Album glow look](docs/fork/look-glow.png) |
+
+The original look, without the song, is in [docs/screenshot.png](docs/screenshot.png).
 
 ### Good to know
 
